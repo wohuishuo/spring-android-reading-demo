@@ -1,0 +1,23 @@
+{
+  "issue": "P-28",
+  "targetRepository": "book-realm",
+  "platform": "teaching-demo-archive",
+  "authoritativeSpecs": [
+    "docs/product/prd/prd-018-automated-quality.md"
+  ],
+  "allowedPaths": [
+    "README.md",
+    "docs/delivery/contracts/p-28.json",
+    "services/",
+    "clients/"
+  ],
+  "requiredCommands": [
+    "npm run verify"
+  ],
+  "checks": {
+    "requiredFiles": [
+      "README.md"
+    ],
+    "forbiddenPatterns": []
+  }
+}

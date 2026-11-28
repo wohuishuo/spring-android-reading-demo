@@ -1,3 +1,19 @@
+# Spring + Android Reading Platform (Teaching Demo Archive)
+
+> **教学示范归档合集**：本仓库于 2026-11-28 将早期（2026 年 6 月）5 个拆分的教学/练习公开仓库合并归档为单一示例仓，供参考工程结构使用，已停止功能演进。
+
+## 收编目录结构
+
+| 子目录 | 原仓库 | 最后提交 |
+| --- | --- | --- |
+| `/`（根项目） | `wohuishuo/book-realm` | 教学根工程 |
+| `services/br-library-service/` | `wohuishuo/br-library-service` | `72ab50e` |
+| `services/br-event-stats/` | `wohuishuo/br-event-stats` | `b89de36` |
+| `services/br-ai-service/` | `wohuishuo/br-ai-service` | `8a452cf` |
+| `clients/br-reader-app/` | `wohuishuo/br-reader-app` | `f98fed2` |
+
+---
+
 <div align="center">
 
 # 书域 BookRealm
