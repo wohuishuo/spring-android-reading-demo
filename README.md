@@ -1,53 +1,43 @@
-# Spring + Android Reading Platform (Teaching Demo Archive)
-
-> **教学示范归档合集**：本仓库于 2026-11-28 将早期（2026 年 6 月）5 个拆分的教学/练习公开仓库合并归档为单一示例仓，供参考工程结构使用，已停止功能演进。
-
-## 收编目录结构
-
-| 子目录 | 原仓库 | 最后提交 |
-| --- | --- | --- |
-| `/`（根项目） | `wohuishuo/book-realm` | 教学根工程 |
-| `services/br-library-service/` | `wohuishuo/br-library-service` | `72ab50e` |
-| `services/br-event-stats/` | `wohuishuo/br-event-stats` | `b89de36` |
-| `services/br-ai-service/` | `wohuishuo/br-ai-service` | `8a452cf` |
-| `clients/br-reader-app/` | `wohuishuo/br-reader-app` | `f98fed2` |
-
----
-
 <div align="center">
 
-# 书域 BookRealm
+<p><b>简体中文</b> · <a href="README.en.md">English</a></p>
 
-**开源跨平台阅读平台:Android 阅读 App + Spring Boot 服务 + AI 原文问答 + 产品 PRD + 在线工程书**
+# Spring + Android Reading Platform (Teaching Demo Archive)
 
-BookRealm 让读者在手机上登录、找书、阅读;系统记录阅读进度;读到不懂的段落时,AI 会基于书中原文给出摘要或回答。
+**开源跨平台阅读平台教学归档：Android Jetpack Compose 客户端 + Spring Boot 多服务 + RabbitMQ 事件总线 + AI 原文问答（RAG） + 产品 PRD 与工程文档**
 
-这个仓库是平台总览、产品 PRD 与在线书:它负责讲清楚用户、范围、架构、技术栈、实现顺序和各服务如何集成。
-
-<br>
-
-### [在线阅读 PRD 与工程书](https://wohuishuo.github.io/book-realm/)
-
-<br>
-
-[![在线阅读](https://img.shields.io/badge/在线阅读-Read_Online-6c63ff?style=for-the-badge&logo=readthedocs&logoColor=white)](https://wohuishuo.github.io/book-realm/)
-[![Last Commit](https://img.shields.io/github/last-commit/wohuishuo/book-realm?style=for-the-badge&color=fed766)](https://github.com/wohuishuo/book-realm/commits/main)
+[![License](https://img.shields.io/badge/Status-Archived_Teaching_Demo-64748b?style=for-the-badge)](https://github.com/wohuishuo/spring-android-reading-demo)
+[![Last Commit](https://img.shields.io/github/last-commit/wohuishuo/spring-android-reading-demo?style=for-the-badge&color=fed766)](https://github.com/wohuishuo/spring-android-reading-demo/commits/main)
 
 [![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.3-6DB33F?style=flat-square&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![RabbitMQ](https://img.shields.io/badge/RabbitMQ-fanout-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)](https://www.rabbitmq.com/)
 [![DeepSeek](https://img.shields.io/badge/DeepSeek-RAG-48cfad?style=flat-square)](https://www.deepseek.com/)
-[![VitePress](https://img.shields.io/badge/Book-VitePress-6c63ff?style=flat-square&logo=vite)](https://vitepress.dev/)
+[![VitePress](https://img.shields.io/badge/Docs-VitePress-6c63ff?style=flat-square&logo=vite)](https://vitepress.dev/)
 
 </div>
 
+> **归档说明**：本仓库于 2026-11-28 将早期（2026 年 6 月）5 个拆分的教学/练习公开仓库合并归档为单一示例仓，保留完整多服务工程结构、PRD 与实验文档供学习与架构参考，不再进行功能演进。
+
+## 收编目录结构
+
+| 子目录 | 原教学模块 | 最后独立提交 |
+| --- | --- | --- |
+| [`/`](.)（根项目） | 教学平台根工程与文档 | — |
+| [`services/br-library-service/`](services/br-library-service/) | 书库内容服务 | `72ab50e` |
+| [`services/br-event-stats/`](services/br-event-stats/) | 事件与阅读统计服务 | `b89de36` |
+| [`services/br-ai-service/`](services/br-ai-service/) | AI 摘要与原文问答服务 | `8a452cf` |
+| [`clients/br-reader-app/`](clients/br-reader-app/) | Android Jetpack Compose 阅读器 | `f98fed2` |
+
 ---
 
-## 一分钟理解
+## 平台概览
 
-**BookRealm 是一个可运行、可拆开复用的 AI 辅助阅读平台;18 份 PRD 定义功能,11 份 ADR 固化决策,Feature 和 Harness 提供验收证据。**
+**这是一个可运行、可拆开复用的全栈教学示例平台：涵盖 18 份 PRD、11 份 ADR、Gherkin Feature 规范以及本地联调脚本。**
 
-读者使用 Android App 登录后,可以搜索公版书、加入书架、打开章节阅读。阅读行为进入统计服务;章节内容由 AI 服务检索,用于摘要和基于原文的问答。
+读者使用 Android App 登录后，可以搜索公版书、加入书架、打开章节阅读；阅读行为通过事件机制进入统计服务；章节内容由 AI 服务检索，用于生成摘要和基于原文的问答。
+
+> 本仓库的根目录保留了平台级 PRD、ADR、Feature 规范与联调脚本说明（详见 [`docs/product/index.md`](docs/product/index.md)）。
 
 ## 平台结构
 
@@ -70,14 +60,14 @@ BookRealm 让读者在手机上登录、找书、阅读;系统记录阅读进度
 
 产品按“产品 → PRD → ADR/UI Rules → Feature → Issue → PR → Harness”管理。下面五个代码组件共同交付 BookRealm,不再称为五个独立 MVP。规格入口见 [`docs/product/index.md`](docs/product/index.md)。
 
-| 仓库 | 读者看到什么 | 工程职责 | 状态 |
+| 组件 / 目录 | 读者看到什么 | 工程职责 | 状态 |
 | --- | --- | --- | --- |
-| [book-realm](https://github.com/wohuishuo/book-realm) | 产品与工程规格 | PRD、ADR、Feature、UI Rules、Harness | ✅ 当前仓 |
-| [user-center-team-project](https://github.com/wohuishuo/user-center-team-project) | 注册、登录、当前用户 | JWT 认证、用户管理、登录事件源 | ✅ 完成 |
-| [br-library-service](https://github.com/wohuishuo/br-library-service) | 搜书、看目录、读章节 | 公版书内容 API:书/章/段/标签 | ✅ 完成 |
-| [br-reader-app](https://github.com/wohuishuo/br-reader-app) | 手机书架、阅读器、AI 按钮 | Jetpack Compose Android 客户端 | ✅ 完成 |
-| [br-event-stats](https://github.com/wohuishuo/br-event-stats) | 登录和阅读统计可查询 | RabbitMQ 事件消费 + 阅读进度 API | ✅ 完成 |
-| [br-ai-service](https://github.com/wohuishuo/br-ai-service) | 摘要、围绕原文提问 | DeepSeek + RAG 原文问答服务 | ✅ 完成 |
+| [平台根工程](.) | 产品与工程规格 | PRD、ADR、Feature、UI Rules、Harness | 已归档 |
+| [user-center-team-project](https://github.com/wohuishuo/user-center-team-project) | 注册、登录、当前用户 | JWT 认证、用户管理、登录事件源 | 独立公开仓库 |
+| [`services/br-library-service/`](services/br-library-service/) | 搜书、看目录、读章节 | 公版书内容 API：书/章/段/标签 | 已合并归档 |
+| [`clients/br-reader-app/`](clients/br-reader-app/) | 手机书架、阅读器、AI 按钮 | Jetpack Compose Android 客户端 | 已合并归档 |
+| [`services/br-event-stats/`](services/br-event-stats/) | 登录和阅读统计可查询 | RabbitMQ 事件消费 + 阅读进度 API | 已合并归档 |
+| [`services/br-ai-service/`](services/br-ai-service/) | 摘要、围绕原文提问 | DeepSeek + RAG 原文问答服务 | 已合并归档 |
 
 ## 规格内容
 

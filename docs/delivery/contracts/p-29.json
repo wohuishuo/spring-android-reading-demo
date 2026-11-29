@@ -1,0 +1,23 @@
+{
+  "issue": "P-29",
+  "targetRepository": "spring-android-reading-demo",
+  "platform": "teaching-demo-archive",
+  "authoritativeSpecs": [
+    "docs/product/prd/prd-018-automated-quality.md"
+  ],
+  "allowedPaths": [
+    "README.md",
+    "README.en.md",
+    "docs/delivery/contracts/p-29.json"
+  ],
+  "requiredCommands": [
+    "npm run verify"
+  ],
+  "checks": {
+    "requiredFiles": [
+      "README.md",
+      "README.en.md"
+    ],
+    "forbiddenPatterns": []
+  }
+}
